@@ -1,0 +1,477 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Saira', sans-serif;
+}
+
+body {
+    background-color: #f0f0f0;
+    color: black;
+    line-height: 1.6;
+    padding: 1rem;
+}
+
+header {
+    position: relative;
+    background-color: #8e3830;
+    color: white;
+    padding: 1rem 2rem;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.header_logo p {
+    font-size: 1.5rem;
+    font-family: 'BBH Bartle';
+}
+
+nav ul{
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-family: 'Saira', sans-serif;
+    font-size: 1.25rem;
+
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+.header_btns {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.header_btn {
+    background-color: #f0f0f0;
+    color: #8e3830;
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: 'Saira', sans-serif;
+}
+
+main section {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    background-color: white;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+}
+
+.main_home {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 4)), url("https://www.petlandtexas.com/wp-content/uploads/2022/04/shutterstock_1290320698-1-scaled.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 650px;
+}
+
+.hero-img {
+    width: 60%;
+}
+
+.hero-img img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.hero-text {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.hero-text h1 {
+    font-size: 2.5rem;
+    font-family: 'BBH Bartle';
+    text-align: center;
+    color: antiquewhite  ;
+}
+
+.hero-text p {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    text-align: center;
+    font-family: 'Saira', sans-serif;
+    color: antiquewhite  ;
+}
+
+.hero-btn {
+    background-color: #8e3830;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size: 1.25rem;
+}
+
+.hero-btn:hover {
+    background-color: transparent;
+    color: antiquewhite;
+    border: 2px solid #8e3830;
+    transition: 1s;
+}
+
+.main_about {
+    flex-direction: column;
+    padding: 2rem;
+    gap: 2rem;
+    background-color: antiquewhite;
+    margin: 2rem 0;
+}
+
+.main_about h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    font-family: 'BBH Bartle';
+    text-decoration: underline;
+    color: #8e3830;
+}
+
+.about_cards {
+    width: 100%;
+    display: flex;
+    gap: 2rem;
+    justify-content: space-around;
+    margin: 0 5rem;
+}
+
+.card {
+    background-color: #8e3830;
+    border-radius: 10px;
+    width: 30%;
+    height: auto;
+    text-align: center;
+    color: white;
+}
+
+.card h2 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    font-family: 'Saira', sans-serif;
+}
+
+.card p {
+    font-size: 1rem;
+    font-family: 'Saira', sans-serif;
+    margin-bottom: 1rem;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    transition: 0.5s;
+}
+
+.main_services {
+    flex-direction: column;
+    padding: 2rem;
+    gap: 2rem;
+}
+
+.main_services h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    font-family: 'BBH Bartle';
+    text-decoration: underline;
+    text-align: center;
+    color: #8e3830;
+}
+
+.services_list {
+    width: 100%;
+    display: flex;
+    gap: 2rem;
+    justify-content: space-around;
+    margin: 0 5rem;
+}
+
+.service_item {
+    background-color: antiquewhite;
+    border-radius: 10px;
+    width: 25%;
+    height: auto;
+    text-align: center;
+    padding: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.service_item h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-family: 'Saira', sans-serif;
+    color: #8e3830;
+}
+
+.service_item p {
+    font-size: 1rem;
+    font-family: 'Saira', sans-serif;
+    margin-bottom: 1rem;
+}
+
+.service_btn {
+    background-color: #8e3830;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: 'Saira', sans-serif;
+}
+
+.service_btn:hover {
+    background-color: transparent;
+    color: #8e3830;
+    border: 2px solid #8e3830;
+    transition: 0.3s;
+}
+
+.main_contact {
+    flex-direction: column;
+    padding: 2rem;
+    gap: 2rem;
+    background-color: antiquewhite;
+}
+
+.main_contact h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    font-family: 'BBH Bartle';
+    text-decoration: underline;
+    text-align: center;
+    color: #8e3830;
+}
+
+.contact_form {
+    width: 50%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact_form input,
+.contact_form textarea {
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: 'Saira', sans-serif;
+}
+
+.contact_form button {
+    background-color: #8e3830;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size: 1.25rem;
+    align-self: center;
+}
+
+.contact_form button:hover {
+    background-color: transparent;
+    color: #8e3830;
+    border: 2px solid #8e3830;
+    transition: 0.3s;
+}
+
+footer {
+    background-color: #8e3830;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+    font-family: 'Saira', sans-serif;
+}
+
+.social_media {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.social_icon {
+    width: 30px;
+    height: 30px;
+}
+
+.hamburger-menu {
+    display: none;
+    width: 45px;
+    height: 35px;
+    background-color: #f0f0f0;
+    flex-direction: column;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.hamburger-menu:hover {
+    background-color: #8e3830;
+    border: 1px solid #f0f0f0;
+
+    .bar {
+        background-color: white;
+    }
+}
+
+.hamburger-menu:active {
+    background-color: #d0d0d0;
+}
+
+.bar {
+    width: 25px;
+    height: 3px;
+    background-color: #8e3830;
+    margin: 2px;
+    border-radius: 2px;
+    align-self: center;
+}
+
+
+@media (max-width: 1000px) {
+    .hero-img {
+        display: none;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        background-color: #8e3830;
+        position: absolute;
+        top: 70px;
+        right: 20px;
+        width: 150px;
+        border-radius: 10px;
+        padding: 1rem;
+    }
+
+    nav ul li {
+        margin-bottom: 1rem;
+    }
+
+    .header_btn {
+        display: none;
+    }
+
+    
+
+    .services_list {
+        flex-wrap: wrap;
+    }
+
+    .hamburger-menu {
+        display: flex;
+    }
+
+    .hamburger-menu:hover {
+        background-color: #8e3830;
+        border: 1px solid #f0f0f0;
+
+        .bar {
+            background-color: white;
+        }
+    }
+}
+
+@media (max-width: 600px) {
+    .header_btn {
+        display: none;
+    }
+    .hero-img, .hero-text {
+        width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .hero-text p {
+        font-size: 1.25rem;
+    }
+
+    .about_cards, .services_list {
+        flex-direction: column;
+        margin: 0 2rem;
+    }
+
+    .card, .service_item {
+        width: 100%;
+    }
+
+    .contact_form {
+        width: 100%;
+        padding: 0 1rem;
+    }
+}
+
+@media (max-width: 400px) {
+    .hero-img {
+        display: none;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .hero-text p {
+        font-size: 1.25rem;
+    }
+
+    .about_cards, .services_list {
+        flex-direction: column;
+        margin: 0 2rem;
+    }
+
+    .card, .service_item {
+        width: 100%;
+    }
+
+    .contact_form {
+        width: 100%;
+        padding: 0 1rem;
+    }
+}
